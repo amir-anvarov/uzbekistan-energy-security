@@ -1,0 +1,11 @@
+indicator,"2030, demand +3.0% per year","2030, demand +4.5% per year","2030, demand +6.0% per year"
+Total generation (terawatt-hours),100.8684,108.4303,116.439
+Renewables required (terawatt-hours),25.2171,27.1076,29.1098
+Gap vs 2025 renewables (terawatt-hours),8.1071,9.9976,11.9998
+Required renewables compound annual growth rate 2025-2030 (% per year),8.066,9.6398,11.2135
+Solar and wind needed if hydroelectric generation in 2030 = 5.0 terawatt-hours (terawatt-hours),20.2171,22.1076,24.1098
+Solar and wind compound annual growth rate if hydroelectric generation in 2030 = 5.0 terawatt-hours (% per year),13.3388,15.3833,17.4014
+Solar and wind needed if hydroelectric generation in 2030 = 6.3 terawatt-hours (terawatt-hours),18.9171,20.8076,22.8098
+Solar and wind compound annual growth rate if hydroelectric generation in 2030 = 6.3 terawatt-hours (% per year),11.8422,13.9933,16.1072
+Solar and wind needed if hydro 2030 = 8.2 terawatt-hours (terawatt-hours),17.0171,18.9076,20.9098
+Solar and wind compound annual growth rate if hydro 2030 = 8.2 terawatt-hours (% per year),9.4995,11.831,14.105

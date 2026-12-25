@@ -1,0 +1,4 @@
+Source,Generation in 2025 (terawatt-hours),Generation in 2030 (terawatt-hours),Extra generation needed (terawatt-hours),"Capacity factor, low end (%)","Capacity factor, high end (%)","Capacity needed, low end (gigawatts)","Capacity needed, high end (gigawatts)","Total installed cost, low end (United States dollars per kilowatt)","Total installed cost, high end (United States dollars per kilowatt)","Capital expenditure, low end (billion United States dollars)","Capital expenditure, high end (billion United States dollars)"
+Solar,6.81,13.1082,6.2982,15.0,20.0,3.5949,4.7931,388.0,691.0,1.3948,3.3121
+Wind,4.0,7.6994,3.6994,25.0,35.0,1.2066,1.6892,861.0,1041.0,1.0389,1.7585
+Solar and wind,10.81,20.8076,9.9976,,,4.8014,6.4824,,,2.4337,5.0705

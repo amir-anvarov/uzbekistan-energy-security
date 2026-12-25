@@ -1,0 +1,37 @@
+country_indicator,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+Uzbekistan — Total generation (terawatt-hours),58.71,60.84,63.146,63.559,66.529,71.483,74.889,77.151,81.644,87.014
+Kazakhstan — Total generation (terawatt-hours),94.642,103.129,107.277,106.514,108.706,115.237,113.606,113.778,118.859,124.571
+Germany — Total generation (terawatt-hours),641.52,644.46,632.28,600.09,566.75,578.83,566.88,506.72,491.819,497.035
+World — Total generation (terawatt-hours),24739.21,25486.179,26508.619,26917.781,26821.738,28365.25,29021.602,29828.022,31120.779,31984.539
+Uzbekistan — Renewables generation (terawatt-hours),6.86,7.94,5.906,6.469,5.009,5.063,6.739,7.951,13.144,17.114
+Kazakhstan — Renewables generation (terawatt-hours),11.986,11.645,10.913,11.128,12.01,12.744,13.442,14.65,17.813,17.805
+Germany — Renewables generation (terawatt-hours),189.13,215.68,222.93,241.17,251.49,232.5,251.54,277.1,286.689,290.57
+World — Renewables generation (terawatt-hours),5869.317,6225.323,6637.328,7002.161,7475.537,7921.4,8492.177,8976.419,9899.574,10781.489
+Uzbekistan — Renewables share of generation (%),11.6846,13.0506,9.3529,10.1779,7.529,7.0828,8.9987,10.3058,16.0992,19.6681
+Kazakhstan — Renewables share of generation (%),12.6646,11.2917,10.1727,10.4475,11.0481,11.0589,11.8321,12.876,14.9867,14.2931
+Germany — Renewables share of generation (%),29.4815,33.4668,35.2581,40.189,44.3741,40.1672,44.3727,54.685,58.2916,58.4607
+World — Renewables share of generation (%),23.7248,24.4263,25.0384,26.0131,27.8712,27.9264,29.2616,30.0939,31.8102,33.7084
+Uzbekistan — Solar and wind generation (terawatt-hours),0.0,0.01,0.006,0.009,0.009,0.093,0.259,1.351,4.944,10.814
+Kazakhstan — Solar and wind generation (terawatt-hours),0.363,0.433,0.535,1.129,2.343,3.533,4.238,5.845,6.526,7.364
+Germany — Solar and wind generation (terawatt-hours),117.48,144.45,154.27,171.11,181.61,163.5,185.11,204.41,211.559,221.976
+World — Solar and wind generation (terawatt-hours),1288.088,1583.623,1844.658,2134.668,2462.803,2930.015,3460.739,4019.717,4711.31,5577.532
+Uzbekistan — Solar and wind share of generation (%),0.0,0.0164,0.0095,0.0142,0.0135,0.1301,0.3458,1.7511,6.0556,12.4279
+Kazakhstan — Solar and wind share of generation (%),0.3836,0.4199,0.4987,1.06,2.1554,3.0659,3.7304,5.1372,5.4905,5.9115
+Germany — Solar and wind share of generation (%),18.3128,22.4141,24.399,28.5141,32.0441,28.2466,32.6542,40.3398,43.0156,44.66
+World — Solar and wind share of generation (%),5.2067,6.2137,6.9587,7.9303,9.1821,10.3296,11.9247,13.4763,15.1388,17.4382
+Uzbekistan — Fossil generation (terawatt-hours),51.85,52.9,57.24,57.09,61.52,66.42,68.15,69.2,68.5,69.9
+Kazakhstan — Fossil generation (terawatt-hours),82.656,91.484,96.364,95.386,96.696,102.493,100.164,99.128,101.046,106.766
+Germany — Fossil generation (terawatt-hours),367.76,352.46,333.35,283.85,250.88,277.2,280.63,222.4,205.13,206.465
+World — Fossil generation (terawatt-hours),16298.426,16666.636,17212.592,17161.537,16697.419,17683.359,17888.985,18154.955,18446.243,18398.034
+Uzbekistan — Fossil share of generation (%),88.3154,86.9494,90.6471,89.8221,92.471,92.9172,91.0013,89.6942,83.9008,80.3319
+Kazakhstan — Fossil share of generation (%),87.3354,88.7083,89.8273,89.5525,88.9519,88.9411,88.1679,87.124,85.0133,85.7069
+Germany — Fossil share of generation (%),57.3263,54.6907,52.7219,47.3012,44.2664,47.8897,49.5043,43.8901,41.7084,41.5393
+World — Fossil share of generation (%),65.8809,65.3948,64.9321,63.7554,62.2533,62.3416,61.6402,60.8654,59.2731,57.5216
+Uzbekistan — Largest source,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas,Natural gas
+Kazakhstan — Largest source,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal
+Germany — Largest source,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Wind,Wind,Wind
+World — Largest source,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal,Coal
+Uzbekistan — Largest source share of generation (%),84.6704,83.2512,86.1971,82.6948,83.9333,84.02,81.4939,80.3619,75.0821,72.0574
+Kazakhstan — Largest source share of generation (%),66.3342,68.4298,70.6191,70.4152,67.7525,63.6323,63.6304,60.6637,58.3868,58.2335
+Germany — Largest source share of generation (%),40.8015,37.436,36.0853,28.5707,23.7494,28.4453,31.7404,27.7352,27.943,26.6122
+World — Largest source share of generation (%),37.9125,38.1164,38.1,36.7415,35.4501,36.1213,35.7153,35.3123,34.2132,33.1309
