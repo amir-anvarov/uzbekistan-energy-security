@@ -50,7 +50,7 @@ Whether Uzbekistan reaches its 25% target depends first on how fast electricity 
 
 Hydro makes the task less predictable. If hydro recovers, it can contribute part of the additional 10 terawatt-hours; if dry years keep it near its weak 2025 level, almost all of the increase must come from solar and wind. Planning only for an average hydro year would therefore leave the target exposed to the weather. A credible path to 25% has to work in a bad hydro year as well, which is why this project treats weak hydro as the central planning assumption rather than as an unfortunate exception.
 
-**Diagram: [Path to 25 percent renewables by 2030](docs/figures/05-target-2030.html)**
+**Diagram: [Path to 25% renewables by 2030](docs/figures/05-target-2030.html)**
 
 Translated into physical construction, the central case requires roughly 4 gigawatts of new solar capacity and about 1.5 gigawatts of new wind capacity — around 5 to 6.5 gigawatts in total, equivalent to adding about two-thirds of today's entire solar and wind fleet in five years. At International Renewable Energy Agency cost benchmarks, that generation capacity alone would cost approximately 2.4–5.1 billion United States dollars, or roughly 0.5–1 billion United States dollars a year, before paying for grid reinforcement, storage and financing. Those additional system costs are not a footnote: solar and wind produce when the weather allows, so their value depends on transmission, flexibility and storage being built alongside them. The binding constraint is therefore unlikely to be whether panels and turbines can be installed in a single year. It is whether finance, grid capacity and system integration can keep pace for five years in a row.
 
