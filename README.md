@@ -4,7 +4,7 @@ In 2025, Uzbekistan's electricity system changed direction. Solar generation mor
 
 The answer is yes, but not automatically. Gas still supplied 72% of Uzbekistan's electricity in 2025, down from 75% a year earlier, which means energy security remains, above all, a gas story. A disruption to gas supply or a sharp rise in its price would still be a shock to almost three quarters of the power system. The new solar and wind fleet has begun to change that exposure, yet one exceptional year does not by itself create a resilient system. It has to be repeated, financed and integrated into the grid for five more years.
 
-**Diagram: [Uzbekistan electricity generation mix](docs/figures/06-generation-mix.html)**
+**Diagram: [Uzbekistan electricity generation mix](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/06-generation-mix.html)**
 
 ## A decade of gas, then a break
 
@@ -26,15 +26,15 @@ Generation by source in Uzbekistan, in terawatt-hours — sources in rows, every
 | **Total** | 58.700 | 60.790 | 63.116 | 63.599 | 66.489 | 71.523 | 74.859 | 77.151 | 81.640 | 87.010 |
 <!-- /FULL_TABLE:history -->
 
-**Diagram: [History of Uzbekistan electricity generation, 2016–2025](docs/figures/04-history.html)**
+**Diagram: [History of Uzbekistan electricity generation, 2016–2025](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/04-history.html)**
 
 ## Ahead of Kazakhstan, still behind the world
 
-**Diagram: [Electricity generation mix by source from 2016 to 2025 — Uzbekistan, Kazakhstan, Germany and the World in rows, every year in columns, with the renewables share of generation in the centre of each donut chart](docs/figures/01-decade-grid.html)**
+**Diagram: [Electricity generation mix by source from 2016 to 2025 — Uzbekistan, Kazakhstan, Germany and the World in rows, every year in columns, with the renewables share of generation in the centre of each donut chart](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/01-decade-grid.html)**
 
-The linked grid is the whole decade at once: Uzbekistan, Kazakhstan, Germany and the World in rows, every year from 2016 to 2025 in columns, and one donut chart for each country in each year. The colours and the order of the sources are the same in every donut chart, every source is named in full in the legend, and the number in the centre of each donut chart is the renewables share of generation in that country and year. Reading a row from left to right is reading that country's transition. Uzbekistan's row is almost entirely natural gas until the solar and wind slices suddenly widen in 2024 and 2025, and its renewables share first falls and then jumps. Kazakhstan's row stays dominated by coal, with only a slow widening of the solar and wind slices. Germany's row changes steadily across the whole decade: the coal and nuclear slices shrink year by year while wind and solar grow. The World row changes slowest of all, which is exactly why a single year would be misleading — the story is the speed of change, and that is only visible across the ten years. The same decade is also available as an animated sequence, one frame per year, in [the animation by year](docs/figures/02-animation-by-year.html), where the animation can be played year by year or stopped on any single year with the year slider.
+The linked grid is the whole decade at once: Uzbekistan, Kazakhstan, Germany and the World in rows, every year from 2016 to 2025 in columns, and one donut chart for each country in each year. The colours and the order of the sources are the same in every donut chart, every source is named in full in the legend, and the number in the centre of each donut chart is the renewables share of generation in that country and year. Reading a row from left to right is reading that country's transition. Uzbekistan's row is almost entirely natural gas until the solar and wind slices suddenly widen in 2024 and 2025, and its renewables share first falls and then jumps. Kazakhstan's row stays dominated by coal, with only a slow widening of the solar and wind slices. Germany's row changes steadily across the whole decade: the coal and nuclear slices shrink year by year while wind and solar grow. The World row changes slowest of all, which is exactly why a single year would be misleading — the story is the speed of change, and that is only visible across the ten years. The same decade is also available as an animated sequence, one frame per year, in [the animation by year](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/02-animation-by-year.html), where the animation can be played year by year or stopped on any single year with the year slider.
 
-**Diagram: [Electricity generation mix in 2025 — Uzbekistan, Kazakhstan, Germany and the World](docs/figures/03-2025-donuts.html)**
+**Diagram: [Electricity generation mix in 2025 — Uzbekistan, Kazakhstan, Germany and the World](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/03-2025-donuts.html)**
 
 The four larger donut charts in the linked diagram show the complete electricity generation mix in 2025 in detail for Uzbekistan, Kazakhstan, Germany and the World, with every source named in full in the legend, the percentage on every slice of at least 4 percent, and the renewables share and total generation in the centre of each chart. The visual difference is immediate: Uzbekistan's mix is dominated by natural gas, Kazakhstan's by coal, Germany's largest slices are wind and solar, and the World mix is still led by coal, followed by natural gas and hydroelectric generation.
 
@@ -50,11 +50,11 @@ Whether Uzbekistan reaches its 25% target depends first on how fast electricity 
 
 Hydro makes the task less predictable. If hydro recovers, it can contribute part of the additional 10 terawatt-hours; if dry years keep it near its weak 2025 level, almost all of the increase must come from solar and wind. Planning only for an average hydro year would therefore leave the target exposed to the weather. A credible path to 25% has to work in a bad hydro year as well, which is why this project treats weak hydro as the central planning assumption rather than as an unfortunate exception.
 
-**Diagram: [Path to 25% renewables by 2030](docs/figures/05-target-2030.html)**
+**Diagram: [Path to 25% renewables by 2030](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/05-target-2030.html)**
 
 Translated into physical construction, the central case requires roughly 4 gigawatts of new solar capacity and about 1.5 gigawatts of new wind capacity — around 5 to 6.5 gigawatts in total, equivalent to adding about two-thirds of today's entire solar and wind fleet in five years. At International Renewable Energy Agency cost benchmarks, that generation capacity alone would cost approximately 2.4–5.1 billion United States dollars, or roughly 0.5–1 billion United States dollars a year, before paying for grid reinforcement, storage and financing. Those additional system costs are not a footnote: solar and wind produce when the weather allows, so their value depends on transmission, flexibility and storage being built alongside them. The binding constraint is therefore unlikely to be whether panels and turbines can be installed in a single year. It is whether finance, grid capacity and system integration can keep pace for five years in a row.
 
-**Diagram: [Sensitivity of the 2030 target to demand growth and hydroelectric generation](docs/figures/07-sensitivity.html)**
+**Diagram: [Sensitivity of the 2030 target to demand growth and hydroelectric generation](https://amir-anvarov.github.io/uzbekistan-energy-security/docs/figures/07-sensitivity.html)**
 
 ## Conclusion
 
